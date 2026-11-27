@@ -32,7 +32,7 @@ git clone https://github.com/arm-ARMY/tvctrl.git /home/root/Apps/NcNgSuit
 mkdir -p /home/root/Apps/ScreenCap
 chmod +x /home/root/Apps/tvctrl /home/root/Apps/NcNgSuit/install.sh
 /home/root/Apps/install.sh
-echo 'export PATH="$PATH:/home/root/Apps" >> /home/root/.profile
+echo 'export PATH="$PATH:/home/root/Apps/NcNgSuit" >> /home/root/.profile
 ```
 
 *(If `install.sh` does not configure your `PATH` automatically—or if you prefer to set it manually—add your script directory to `/home/root/.profile` so `tvctrl` can be run from any folder:)*
